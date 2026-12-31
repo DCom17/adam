@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam — Privacy Policy</title>
+<meta name="color-scheme" content="dark light">
+<style>
+  :root { --bg:#04060b; --panel:#0a1420; --ink:#eefafd; --text:#c9e4ec; --dim:#8fb9c6; --cyan:#21e6ff; --edge:rgba(33,230,255,.15); }
+  @media (prefers-color-scheme: light) { :root { --bg:#f7fbfc; --panel:#ffffff; --ink:#04121a; --text:#1d3a44; --dim:#4b6b76; --cyan:#007f93; --edge:rgba(0,127,147,.2); } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { color:var(--ink); font-size: 30px; letter-spacing:-.5px; margin:0 0 4px; }
+  h2 { color:var(--ink); font-size: 19px; margin: 32px 0 8px; }
+  .meta { color: var(--dim); font-size: 14px; margin-bottom: 24px; }
+  .tldr { background: var(--panel); border:1px solid var(--edge); border-radius: 14px; padding: 16px 18px; }
+  .tldr strong { color: var(--cyan); }
+  a { color: var(--cyan); }
+  li { margin: 4px 0; }
+  table { width:100%; border-collapse: collapse; font-size: 15px; }
+  td, th { text-align:left; padding: 8px 6px; border-bottom: 1px solid var(--edge); vertical-align: top; }
+  th { color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <div class="meta">Adam: Life Tracker Game, for iPhone and Android · Campos Systems LLC · Effective October 16, 2026 · Updated December 31, 2026</div>
+
+  <div class="tldr">
+    <strong>Short version:</strong> Adam runs on your phone. What you tell Adam stays on your phone: we never receive what you log, and we never sell or share anything. There's no account, no analytics and no ads. If you choose to join Friends, the streaks and totals you pick are locked on your phone before they're sent, and our server only holds them in a form it can't open. The few things we do receive (a random install number for updates, a push address if you allow Friends notifications, and any report you choose to send) are listed below under What we collect. If you scan a food barcode, only that barcode number is sent to Open Food Facts to look the food up.
+  </div>
+
+  <h2>What Adam stores, and where</h2>
+  <p>Everything you log — water, weight, sleep, steps, workouts, mood, food, spending, the money accounts, balances, bills and paydays you add (Finance → Setup, or Adam's money setup), to-dos, reminders, calendar events, notes ("memories") and your settings — is saved in a database inside the app on your iPhone. Campos Systems LLC never receives a copy.</p>
+  <p>Because the data lives in the app, it's included in your normal iPhone backup (iCloud or computer) if you have backups turned on. Those backups are handled by Apple and you, not by us.</p>
+
+  <h2>Voice</h2>
+  <p>When you tap the microphone, Adam uses Apple's speech recognition in <strong>on-device mode</strong>: your voice is turned into text on your iPhone and isn't sent to Apple's or anyone's servers. If your iPhone can't recognize speech on-device, Adam tells you so and lets you type instead. It never quietly switches to a server.</p>
+  <p>Spoken replies use your iPhone's built-in voices, or an optional downloaded voice, both on-device. The voice download (about 130 MB) only starts when you tap it in Settings and comes straight from GitHub (github.com), where the open-source voice is published. As with any download, GitHub sees the request (for example your IP address) under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">its own privacy statement</a>. Adam sends nothing about you with it.</p>
+  <p><strong>Siri:</strong> "Hey Siri, tell Adam …" and "log a glass of water in Adam" hand your words to Adam through Apple's App Intents on the phone. Siri's own processing follows Apple's Siri privacy settings; Adam only receives the text and saves it locally.</p>
+
+  <h2>Apple Health, Health Connect, Calendar and notifications (optional)</h2>
+  <ul>
+    <li><strong>Apple Health:</strong> if you turn it on, Adam reads your steps, sleep, workouts and weight (going back up to one year, so your charts and averages include your past) and writes the water, weight and food you log. Health data is used only to show your own progress inside the app. It is never used for advertising, never shared, and never leaves your device through Adam.</li>
+    <li><strong>Calendar:</strong> if you turn it on, Adam reads events to answer "what's on my calendar" and adds events you ask for. Calendar data stays on your iPhone.</li>
+    <li><strong>Notifications:</strong> reminders and nudges are scheduled locally on your iPhone. Only Friends notifications (a League message, a friend at your door) come from a server; see Friends below.</li>
+  </ul>
+  <p>You can turn any of these off in the app or in iPhone Settings at any time.</p>
+
+  <h2>The optional AI model download</h2>
+  <p>On iPhones without Apple Intelligence, you can choose to download an open AI model (Meta's Llama 3.2 3B, about 2 GB) so Adam understands more phrasings. The download only starts when you tap <em>Download model</em>. It comes straight from Hugging Face (huggingface.co), a public model host. As with any download, Hugging Face sees the request (for example your IP address) under <a href="https://huggingface.co/privacy">its own privacy policy</a>. Adam sends nothing about you with it. Once downloaded, the model runs entirely on your iPhone.</p>
+  <p>On iPhones with Apple Intelligence, Adam can use Apple's on-device model instead. No download is needed and nothing leaves the device.</p>
+  <h2>Software updates</h2>
+  <p>When Adam opens, it checks Expo's update service (u.expo.dev, run by Expo, Inc.) for a newer version of its own code, so fixes can reach you without waiting for an App Store release. That check sends only what's needed to pick the right update: the app's version, its platform and the update channel. It also carries a random number made on your phone for this one install (Expo uses it to count update checks); it isn't linked to your name, your Apple or Google account, or anything you log. It carries none of your data. Updates contain only Adam's code and artwork, never anything about you.</p>
+
+  <h2>Adam Pro</h2>
+  <p>Adam Pro is an optional subscription bought through the App Store. Apple handles the payment and your subscription; Adam asks Apple whether a subscription is active and stores only that yes/no on your iPhone. We never see your card, your Apple ID or your billing details. You manage or cancel it in your Apple ID subscriptions, and Adam keeps working without Pro.</p>
+
+  <h2>Adam's friends (the Find Adam hunt)</h2>
+  <p>In Show Low, Arizona, Adam's orb was hidden for people to find at findadam.app. <em>Settings → Privacy &amp; about → Thank you, friends</em> shows the people who found it. Opening that screen downloads the public list of their chosen names from findadam.app; nothing about you is sent. If you found the orb, you can type your one-time prize code there: Adam sends only that code to findadam.app to check it hasn't been used and to learn which Show Low prize it unlocks, and the site stores codes only as scrambled fingerprints that aren't linked to any person. What the hunt website itself keeps is explained at <a href="https://findadam.app/privacy">findadam.app/privacy</a>.</p>
+
+  <h2 id="food-scanner">Food scanner (optional)</h2>
+  <p>When you scan a barcode on a food package, Adam reads it with the camera on your phone. The picture is never saved or sent. Only the barcode number is sent to <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, a free public food database, to look up the food's name and nutrition. No name, account, device identifier or anything you've logged goes with it, and the request never comes to us. The food you log, and products you've scanned before, stay on your phone, so a repeat scan works without internet. Open Food Facts' <a href="https://world.openfoodfacts.org/privacy">privacy policy</a> covers their servers.</p>
+
+  <h2 id="friends">Friends (optional)</h2>
+  <p>Friends lets you invite people to a small group (up to 12) and see each other's progress. It is off until you make or join a group, and nothing is sent before then.</p>
+  <ul>
+    <li><strong>What's shared:</strong> only the items you pick (for example your water goal, steps, sleep, workouts, quests or runs), and only as summaries: a row of done / not-done days for the last two weeks, your current and best streak, and totals for the last 7 days, the last 30 days, this year and all time. Your logs, meals, money, notes and health readings are never shared. You also share the name you type, any cheers you send, and your scores in challenges you play with people in the group.</li>
+    <li><strong>Locked before it leaves:</strong> your phone encrypts that summary (XChaCha20-Poly1305) with a key made for the group. The key exists only on the members' phones and inside the invite link, after the <code>#</code>, a part of a link that browsers and apps don't send to any server. Anyone you send the link to can join, so send it only to people you want in the group.</li>
+    <li><strong>What our server holds:</strong> Campos Systems LLC runs a small relay at friends.findadam.app (on Cloudflare). For each member it keeps one encrypted box under a random number, plus a scrambled fingerprint of a random code that lets only your phone replace or delete your box. It can't open the boxes, so it can't see your name or anything you share. There is no account, email or phone number, and no device identifier unless you allow Friends notifications (below). We don't keep request logs. Like any website, the relay and Cloudflare see your IP address to answer a request; it isn't stored with your box.</li>
+    <li><strong>League messages:</strong> what you type in a League is encrypted on your phone with the same key, and only the group can read it. The relay keeps the locked messages for up to 30 days (the newest 200), then deletes them. You can take back your own message, and report or block anyone.</li>
+    <li><strong>Reports:</strong> if you report someone, what you send us is readable: the name they show, the message you reported (if any), the reason and note you add, and the random numbers of that League and player. We use it only to act on the report, and delete it after 90 days. Nothing about who sent it is kept.</li>
+    <li><strong>House visits:</strong> while you visit a friend's house, where your Adam walks and what you say pass through the relay encrypted and aren't stored. It notes which random numbers are visiting each other until the visit ends, and counts visits per day. Your card also carries how your Adam's house and outfit look, so friends can visit; you can turn visits off.</li>
+    <li><strong>Notifications (optional):</strong> if you allow notifications on iPhone, the relay keeps a push address for your phone, your language, which alerts you want, your quiet hours and the random numbers of people you blocked, so it can tell you about a new message or a visitor while Adam is closed. They are sent through Expo (Expo, Inc.) and Apple, and only say that something happened, never who or what. Turn them off in Adam and the address is deleted the next time Adam connects. It is also deleted when you leave the League, or after 90 days without opening Adam.</li>
+    <li><strong>How long:</strong> your box is replaced each time Adam updates it. If you leave a group, Adam deletes your box and your messages right away. A box nobody updates for 90 days is deleted automatically.</li>
+  </ul>
+
+  <p>Apart from the optional model and voice downloads, the update check, App Store purchases, the Adam's friends screen and Friends above, Adam makes no network requests.</p>
+
+  <h2>Backups you make</h2>
+  <p>"Export backup" creates a file with your Adam data and opens the iPhone share sheet. Where it goes (Files, iCloud Drive, AirDrop, email) is your choice. We never see it. "Restore backup" reads a backup file you pick.</p>
+  <p>On iPhone you can also turn on "Back up to iCloud automatically" (Settings → Privacy &amp; about). Adam then writes the same backup file, at most once a day, to its own folder in your iCloud Drive (Files → iCloud Drive → Adam) and keeps the newest 7. It is stored by Apple in your own iCloud account. We never see it. Turn it off any time.</p>
+
+  <h2>Adam on Android</h2>
+  <p>The Android app is the same app and follows everything above, with Android's equivalents in place of Apple's:</p>
+  <ul>
+    <li><strong>Storage and backups:</strong> your data is saved in a database inside the app on your phone. If Android backup is on, the phone includes it in your own Google account backup; that backup is handled by Google and you, not by us.</li>
+    <li><strong>Voice:</strong> speech recognition runs in on-device mode using your phone's offline language pack. If the pack isn't installed, Adam tells you how to get it and lets you type; it never switches to a server. Spoken replies use your phone's text-to-speech or the optional downloaded voice.</li>
+    <li><strong>Health Connect instead of Apple Health:</strong> see <a href="#health-connect">Health Connect</a> below.</li>
+    <li><strong>No Siri or Apple Intelligence:</strong> those features don't exist on Android. The AI model is the optional Llama download described above.</li>
+    <li><strong>Calendar:</strong> if you allow it, Adam reads and adds events in a calendar on your phone. If that calendar syncs to an online account (such as Google), the calendar's own sync carries the event, as with any event you add.</li>
+    <li><strong>Adam Pro:</strong> bought through Google Play. Google handles the payment and your subscription; Adam asks Google Play whether a subscription is active and stores only that yes/no on your phone. We never see your card, your Google account or your billing details. Manage or cancel it in Google Play → Payments &amp; subscriptions.</li>
+    <li><strong>Network:</strong> apart from the optional model and voice downloads, the update check, Google Play purchases, the Adam's friends screen and Friends, Adam makes no network requests.</li>
+  </ul>
+
+  <h2 id="health-connect">Health Connect (Android)</h2>
+  <p>On Android, Adam can read health data from Health Connect, where apps such as Samsung Health, Fitbit and Google Fit and many watches, rings and scales keep it. It is off until you turn it on in <em>Settings → Connections → Health Connect</em> and allow it in Health Connect's own permission screen.</p>
+  <ul>
+    <li><strong>What Adam reads:</strong> steps, sleep (sessions and stages), exercise sessions and weight, plus your past data (up to one year back) if you allow Health Connect's "access past data" permission. Adam never writes to Health Connect.</li>
+    <li><strong>How it is used:</strong> only to show your own sleep, activity and weight progress inside the app (cards, charts, averages and answers to your questions). It is stored only in the app's database on your phone.</li>
+    <li><strong>Never shared or sold:</strong> Health Connect data never leaves your phone through Adam, is never sent to Campos Systems LLC or anyone else, and is never used for advertising, profiling or any purpose other than showing it to you.</li>
+    <li><strong>Limited Use:</strong> Adam's use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>, including the Limited Use requirements.</li>
+    <li><strong>Turning it off:</strong> switch it off in Adam's Settings, or remove Adam's access in Health Connect. <em>Settings → Privacy &amp; about → Delete all data</em> erases what Adam copied.</li>
+  </ul>
+
+  <h2>What we collect</h2>
+  <table>
+    <tr><th>Data</th><th>Collected by Campos Systems LLC?</th></tr>
+    <tr><td>Anything you log, say or type</td><td>No</td></tr>
+    <tr><td>Health, calendar, location, contacts</td><td>No</td></tr>
+    <tr><td>Usage analytics, crash reports</td><td>No</td></tr>
+    <tr><td>Random install number (update checks) and, if you allow Friends notifications, your phone's push address</td><td>Yes, only to deliver updates and notifications. Never linked to your identity, never used for ads or tracking</td></tr>
+    <tr><td>Reports you send about someone in a League (optional)</td><td>Yes, only to act on them; deleted after 90 days</td></tr>
+    <tr><td>Advertising or tracking data</td><td>No</td></tr>
+    <tr><td>Barcode numbers you scan (optional)</td><td>No: sent straight from your phone to Open Food Facts, never to us</td></tr>
+    <tr><td>What you share in Friends (optional)</td><td>Stored only encrypted, in a form we can't read; deleted when you leave or after 90 days without updates</td></tr>
+  </table>
+  <p>If you buy Adam Pro, the purchase is handled by Apple or Google Play. They tell us that a purchase happened and give us sales reports. Any order details the store shows us are used only to handle refunds and support requests, never for marketing.</p>
+  <p>If you email us for support, we receive what you choose to send, use it only to help you, and delete it when we no longer need it.</p>
+
+  <h2>Deleting your data</h2>
+  <p>In Adam: <em>Settings → Privacy &amp; about → Delete all data</em> erases everything in the app. Deleting the app also deletes its data from your iPhone (copies in your own backups stay until those backups are replaced). Data written to Apple Health stays in Apple Health until you delete it there.</p>
+
+  <h2>Children</h2>
+  <p>Adam isn't directed at children under 13, and we don't knowingly collect any data from children. Leagues, chat and visits are for people 13 and older.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we'll update the date above and, for meaningful changes, say so in the app's release notes. We won't start collecting data without changing this policy first.</p>
+
+  <h2>Contact</h2>
+  <p>Campos Systems LLC · <a href="mailto:support@camposenterprises.org">support@camposenterprises.org</a></p>
+</main>
+</body>
+</html>
